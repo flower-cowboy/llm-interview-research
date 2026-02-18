@@ -1,6 +1,12 @@
 # Environment
 .env
 
+# Analysis folder
+Analysis/
+
+# Individual plots (cross_plots kept)
+plots/
+
 # Paper report
 paper_report/
 

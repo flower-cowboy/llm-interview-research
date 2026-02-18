@@ -15,7 +15,6 @@ Human data sourced from the [Pull Request Contributors Analysis Dataset](https:/
 - `analysis.R` / `cross_analysis.R` — statistical analysis scripts (Mann-Whitney U, Chi-squared)
 - `claude_survey.ipynb` — LLM survey generation notebook
 - `data/` — processed datasets
-- `plots/` — individual question distribution plots
 - `cross_plots/` — human vs. LLM comparison plots
 - `requirements.txt` — Python dependencies
 
