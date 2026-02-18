@@ -1,0 +1,109 @@
+"role","years.programming","Open.Source.projects","You.work.for","count","proportion"
+"Documentation contributor","1 - 2","1 - 2","Open Source Software",1,0.0013869625520111
+"Documentation contributor","1 - 2","1 - 2","The academia",1,0.0013869625520111
+"Documentation contributor","1 - 2","1 - 2","The industry",1,0.0013869625520111
+"Documentation contributor","10+","1 - 2","Open Source Software",1,0.0013869625520111
+"Documentation contributor","10+","10+","The industry",1,0.0013869625520111
+"Documentation contributor","10+","3 - 6","The industry",2,0.00277392510402219
+"Documentation contributor","10+","7 - 10","The academia",1,0.0013869625520111
+"Documentation contributor","10+","7 - 10","The industry",3,0.00416088765603329
+"Documentation contributor","3 - 6","1 - 2","Open Source Software",1,0.0013869625520111
+"Documentation contributor","3 - 6","3 - 6","The industry",2,0.00277392510402219
+"Documentation contributor","3 - 6","7 - 10","Open Source Software",1,0.0013869625520111
+"Documentation contributor","3 - 6","< 1","The industry",1,0.0013869625520111
+"Project owner","1 - 2","1 - 2","The industry",1,0.0013869625520111
+"Project owner","1 - 2","3 - 6","Open Source Software",1,0.0013869625520111
+"Project owner","10+","1 - 2","The academia",1,0.0013869625520111
+"Project owner","10+","1 - 2","The government",1,0.0013869625520111
+"Project owner","10+","1 - 2","The industry",8,0.0110957004160888
+"Project owner","10+","10+","Open Source Software",2,0.00277392510402219
+"Project owner","10+","10+","The academia",1,0.0013869625520111
+"Project owner","10+","10+","The industry",13,0.0180305131761442
+"Project owner","10+","3 - 6","Open Source Software",6,0.00832177531206657
+"Project owner","10+","3 - 6","The academia",6,0.00832177531206657
+"Project owner","10+","3 - 6","The industry",12,0.0166435506241331
+"Project owner","10+","7 - 10","Open Source Software",9,0.0124826629680999
+"Project owner","10+","7 - 10","The academia",5,0.00693481276005548
+"Project owner","10+","7 - 10","The government",2,0.00277392510402219
+"Project owner","10+","7 - 10","The industry",10,0.013869625520111
+"Project owner","3 - 6","1 - 2","Open Source Software",1,0.0013869625520111
+"Project owner","3 - 6","1 - 2","The academia",2,0.00277392510402219
+"Project owner","3 - 6","1 - 2","The industry",5,0.00693481276005548
+"Project owner","3 - 6","3 - 6","Open Source Software",3,0.00416088765603329
+"Project owner","3 - 6","3 - 6","The academia",2,0.00277392510402219
+"Project owner","3 - 6","3 - 6","The industry",6,0.00832177531206657
+"Project owner","3 - 6","< 1","The academia",1,0.0013869625520111
+"Project owner","3 - 6","< 1","The industry",1,0.0013869625520111
+"Project owner","7 - 10","1 - 2","The industry",4,0.00554785020804438
+"Project owner","7 - 10","3 - 6","Open Source Software",1,0.0013869625520111
+"Project owner","7 - 10","3 - 6","The academia",2,0.00277392510402219
+"Project owner","7 - 10","3 - 6","The industry",7,0.00970873786407767
+"Project owner","7 - 10","7 - 10","Open Source Software",1,0.0013869625520111
+"Project owner","7 - 10","7 - 10","The industry",2,0.00277392510402219
+"Source code contributor","1 - 2","1 - 2","Open Source Software",2,0.00277392510402219
+"Source code contributor","1 - 2","1 - 2","The academia",3,0.00416088765603329
+"Source code contributor","1 - 2","1 - 2","The industry",8,0.0110957004160888
+"Source code contributor","1 - 2","< 1","Open Source Software",2,0.00277392510402219
+"Source code contributor","1 - 2","< 1","The academia",1,0.0013869625520111
+"Source code contributor","1 - 2","< 1","The industry",8,0.0110957004160888
+"Source code contributor","10+","1 - 2","Open Source Software",1,0.0013869625520111
+"Source code contributor","10+","1 - 2","The academia",9,0.0124826629680999
+"Source code contributor","10+","1 - 2","The government",1,0.0013869625520111
+"Source code contributor","10+","1 - 2","The industry",41,0.0568654646324549
+"Source code contributor","10+","10+","Open Source Software",11,0.0152565880721221
+"Source code contributor","10+","10+","The academia",18,0.0249653259361997
+"Source code contributor","10+","10+","The industry",43,0.0596393897364771
+"Source code contributor","10+","3 - 6","Open Source Software",19,0.0263522884882108
+"Source code contributor","10+","3 - 6","The academia",14,0.0194174757281553
+"Source code contributor","10+","3 - 6","The government",2,0.00277392510402219
+"Source code contributor","10+","3 - 6","The industry",77,0.106796116504854
+"Source code contributor","10+","7 - 10","Open Source Software",5,0.00693481276005548
+"Source code contributor","10+","7 - 10","The academia",4,0.00554785020804438
+"Source code contributor","10+","7 - 10","The government",2,0.00277392510402219
+"Source code contributor","10+","7 - 10","The industry",29,0.0402219140083218
+"Source code contributor","10+","< 1","The government",1,0.0013869625520111
+"Source code contributor","10+","< 1","The industry",5,0.00693481276005548
+"Source code contributor","10+","Never","The industry",3,0.00416088765603329
+"Source code contributor","3 - 6","1 - 2","Open Source Software",13,0.0180305131761442
+"Source code contributor","3 - 6","1 - 2","The academia",9,0.0124826629680999
+"Source code contributor","3 - 6","1 - 2","The government",1,0.0013869625520111
+"Source code contributor","3 - 6","1 - 2","The industry",50,0.0693481276005548
+"Source code contributor","3 - 6","3 - 6","Open Source Software",11,0.0152565880721221
+"Source code contributor","3 - 6","3 - 6","The academia",11,0.0152565880721221
+"Source code contributor","3 - 6","3 - 6","The government",3,0.00416088765603329
+"Source code contributor","3 - 6","3 - 6","The industry",25,0.0346740638002774
+"Source code contributor","3 - 6","7 - 10","Open Source Software",4,0.00554785020804438
+"Source code contributor","3 - 6","< 1","Open Source Software",4,0.00554785020804438
+"Source code contributor","3 - 6","< 1","The academia",4,0.00554785020804438
+"Source code contributor","3 - 6","< 1","The industry",16,0.0221914008321775
+"Source code contributor","3 - 6","Never","The academia",1,0.0013869625520111
+"Source code contributor","3 - 6","Never","The industry",3,0.00416088765603329
+"Source code contributor","7 - 10","1 - 2","The academia",6,0.00832177531206657
+"Source code contributor","7 - 10","1 - 2","The industry",21,0.029126213592233
+"Source code contributor","7 - 10","3 - 6","Open Source Software",6,0.00832177531206657
+"Source code contributor","7 - 10","3 - 6","The academia",6,0.00832177531206657
+"Source code contributor","7 - 10","3 - 6","The government",1,0.0013869625520111
+"Source code contributor","7 - 10","3 - 6","The industry",36,0.0499306518723994
+"Source code contributor","7 - 10","7 - 10","Open Source Software",4,0.00554785020804438
+"Source code contributor","7 - 10","7 - 10","The academia",1,0.0013869625520111
+"Source code contributor","7 - 10","7 - 10","The industry",15,0.0208044382801664
+"Source code contributor","7 - 10","< 1","Open Source Software",1,0.0013869625520111
+"Source code contributor","7 - 10","< 1","The academia",3,0.00416088765603329
+"Source code contributor","7 - 10","< 1","The government",1,0.0013869625520111
+"Source code contributor","7 - 10","< 1","The industry",7,0.00970873786407767
+"Source code contributor","7 - 10","Never","The industry",1,0.0013869625520111
+"Source code contributor","< 1","1 - 2","Open Source Software",1,0.0013869625520111
+"Source code contributor","< 1","1 - 2","The industry",1,0.0013869625520111
+"Source code contributor","< 1","10+","Open Source Software",1,0.0013869625520111
+"Source code contributor","< 1","< 1","Open Source Software",1,0.0013869625520111
+"Source code contributor","< 1","< 1","The academia",1,0.0013869625520111
+"Source code contributor","< 1","< 1","The industry",1,0.0013869625520111
+"Translator","1 - 2","1 - 2","The industry",1,0.0013869625520111
+"Translator","10+","3 - 6","The academia",1,0.0013869625520111
+"Translator","10+","3 - 6","The industry",1,0.0013869625520111
+"Translator","3 - 6","3 - 6","The industry",2,0.00277392510402219
+"Translator","3 - 6","Never","The academia",1,0.0013869625520111
+"Translator","7 - 10","3 - 6","Open Source Software",1,0.0013869625520111
+"Translator","< 1","1 - 2","The academia",1,0.0013869625520111
+"Translator","< 1","3 - 6","Open Source Software",1,0.0013869625520111
+"Translator","< 1","< 1","Open Source Software",1,0.0013869625520111

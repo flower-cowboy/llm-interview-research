@@ -1,0 +1,16 @@
+# Environment
+.env
+
+# Paper report
+paper_report/
+
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# R session data
+.Rhistory
+.RData
